@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Ann Sumy 👋
+👯 I’m looking to collaborate on data platform and AI projects
 
-<!--
-**Ann-hub-dot/Ann-hub-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## SQL Skills
+- Oracle SQL
+- Sybase
+- Database Design
+- Query Optimization
+- Stored Procedures
+- Performance Tuning
+- SQL Reports
 
-Here are some ideas to get you started:
+## Programming
+- PL/SQL
+- Java
+- Python
+- Unix Shell Scripting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Sales Analysis Dashboard
+- Employee Management System
+- SQL Interview Questions
+
+## Certifications
+- Oracle APEX: Foundations
+- DevOps Foundations: Continuous Delivery/Continuous Integration
+- Python for Data Engineering: From Beginner to Advanced
+- Oracle Cloud Infrastructure 2025 Generative AI Professional (1Z0-1127-25)
